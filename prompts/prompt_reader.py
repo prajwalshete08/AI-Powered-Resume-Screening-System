@@ -1,0 +1,39 @@
+import os
+
+PROMPT_DIR = os.path.dirname(os.path.abspath(__file__))
+
+def get_ats_prompt():
+    path = os.path.join(PROMPT_DIR, "ats_prompt.md")
+
+    with open(path, "r", encoding="utf-8") as file:
+        return file.read()
+
+def get_skills_prompt():
+    path = os.path.join(PROMPT_DIR, "skills_prompt.md")
+
+    with open(path, "r", encoding="utf-8") as file:
+        return file.read()
+
+def get_interview_prompt():
+    path = os.path.join(PROMPT_DIR, "interview_prompt.md")
+
+    with open(path, "r", encoding="utf-8") as file:
+        return file.read()
+
+def get_evaluation_prompt():
+    path = os.path.join(PROMPT_DIR, "evaluation_prompt.md")
+
+    with open(path, "r", encoding="utf-8") as file:
+        return file.read()
+
+def get_rewrite_prompt():
+    path = os.path.join(PROMPT_DIR, "rewrite_prompt.md")
+
+    with open(path, "r", encoding="utf-8") as file:
+        return file.read()
+
+def get_format_prompt():
+    path = os.path.join(PROMPT_DIR, "format_prompt.md")
+
+    with open(path, "r", encoding="utf-8") as file:
+        return file.read()
